@@ -1,13 +1,19 @@
 <div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/qila-rs/.github/main/assets/qila-white.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/qila-rs/.github/main/assets/qila-dark.svg">
+    <img
+      alt="Qila"
+      width="320"
+      src="https://raw.githubusercontent.com/qila-rs/.github/main/assets/qila-dark.svg">
+  </picture>
 
-<img src="https://github.com/qila-rs.png" width="120" alt="Qila Logo">
-
-# Qila
-
-### The Open Source Zero Trust API Gateway
-
-**Never trust. Always verify.**
-
+  <h3>The Open Source Zero Trust API Gateway</h3>
+  <p><em>Never trust. Always verify.</em></p>
 </div>
 
 ---
